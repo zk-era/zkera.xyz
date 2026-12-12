@@ -5,7 +5,7 @@ Public marketing site for Era (Sepolia). Next.js App Router.
 **Scope:** waitlist CTA, live status from operator `/health`, link to the RainbowKit reference client. Not an Era wallet. Not the faucet. BFF-only secrets — never `PARTNER_API_KEY` / partner JWT in the browser or `NEXT_PUBLIC_*`. ZK is at `settleBatch`, not per send.
 
 **Domain:** `zkera.xyz`  
-**Live vault (Sepolia):** [`0xa61a0569C4918C3B8b05d77A6a1638023859b565`](https://sepolia.etherscan.io/address/0xa61a0569C4918C3B8b05d77A6a1638023859b565)  
+**Live vault (Sepolia):** [`0xD24285693CD4401abA1d80826B277058a55467bb`](https://sepolia.etherscan.io/address/0xD24285693CD4401abA1d80826B277058a55467bb)  
 **Operator:** `https://operator.zkera.xyz`
 
 Own repo under `zk-era/zkera.xyz`.
