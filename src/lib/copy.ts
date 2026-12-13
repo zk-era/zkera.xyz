@@ -11,6 +11,9 @@
  * dollar fee claims in Home hero · “credits” · “fast” on the queue step
  */
 
+import { VAULT_ADDRESS } from "@/lib/config";
+import { shortHex } from "@/lib/format";
+
 export const site = {
   name: "Era",
   domain: "zkera.xyz",
@@ -177,7 +180,7 @@ export const resources = {
     },
     {
       title: "Live vault",
-      body: "0xa61a0569…b565 on Sepolia.",
+      body: `${shortHex(VAULT_ADDRESS, 8, 4)} on Sepolia.`,
     },
   ],
   dontTitle: "What we don’t claim",
